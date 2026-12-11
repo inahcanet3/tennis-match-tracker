@@ -1,0 +1,30 @@
+# Tennis Match Tracker — Initial Project Plan
+Date: 2026-12-11
+
+## Project purpose
+Create a Python application that lets a user record tennis match results, review personal performance history, rate themselves and opponents, and estimate outcomes against future opponents.
+
+## Planned structure
+- `frontend/`: Tkinter graphical user interface.
+- `backend/`: application rules and SQLite database access.
+- `database/`: SQLite database file created automatically on first launch.
+- `plans/`: dated planning notes for AI-assisted development.
+
+## Initial functionality
+1. Record match date, opponent, win/loss result, score, self-rating, opponent rating, and notes.
+2. Store opponents and matches in SQLite.
+3. Display overall match count, wins, losses, win percentage, and average self-rating.
+4. Display match history.
+5. Estimate a future matchup using recorded win percentage and player ratings.
+
+## Initial implementation decisions
+- Use Python's built-in `tkinter` for the interface.
+- Use Python's built-in `sqlite3` for persistent storage.
+- Keep the prediction method transparent and simple; it is an estimate, not a guarantee.
+- Avoid external packages so setup is straightforward.
+
+## Future improvements
+- Add editing/deleting matches.
+- Add opponent-specific head-to-head records and charts.
+- Improve prediction logic as more match data becomes available.
+- Add automated tests and input validation.
